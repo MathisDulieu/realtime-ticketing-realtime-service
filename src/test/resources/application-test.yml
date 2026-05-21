@@ -18,7 +18,10 @@ logging:
 # Realtime
 realtime:
   kafka:
-    group-id: group-id-test
+    groupId: realtime_service_group_test
     topics:
-      - test-topic-1
-      - test-topic-2
+      - json_realtime_reservation_confirmed_test
+      - json_realtime_reservation_cancelled_test
+      - json_realtime_reservation_failed_test
+      - json_realtime_inventory_updated_test
+      - json_realtime_inventory_sold_out_test

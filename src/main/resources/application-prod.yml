@@ -14,9 +14,3 @@ logging:
     com.mathisdulieu.ticketing: INFO
   pattern:
     console: "%d{yyyy-MM-dd'T'HH:mm:ss.SSSZ} [%thread] %-5level %logger{36} - %msg%n"
-
-# Realtime
-realtime:
-  kafka:
-    group-id: ${KAFKA_GROUP_ID}
-    topics: ${KAFKA_TOPICS}

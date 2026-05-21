@@ -18,7 +18,10 @@ logging:
 # Realtime
 realtime:
   kafka:
-    group-id: group-id-local
+    groupId: realtime_service_group_local
     topics:
-      - local-topic-1
-      - local-topic-2
+      - json_realtime_reservation_confirmed_local
+      - json_realtime_reservation_cancelled_local
+      - json_realtime_reservation_failed_local
+      - json_realtime_inventory_updated_local
+      - json_realtime_inventory_sold_out_local

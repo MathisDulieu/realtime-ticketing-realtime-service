@@ -39,7 +39,10 @@ server:
 
 realtime:
   kafka:
-    groupId: my-group-id
+    groupId: realtime_service_group
     topics:
-      - topic-1
-      - topic-2
+      - json_realtime_reservation_confirmed
+      - json_realtime_reservation_cancelled
+      - json_realtime_reservation_failed
+      - json_realtime_inventory_updated
+      - json_realtime_inventory_sold_out
