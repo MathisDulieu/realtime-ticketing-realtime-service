@@ -129,6 +129,7 @@
                             </rules>
                             <excludes>
                                 <exclude>com/mathisdulieu/ticketing/realtime/RealtimeTicketingRealtimeServiceApplication.class</exclude>
+                                <exclude>com/mathisdulieu/ticketing/realtime/**/*Config.class</exclude>
                             </excludes>
                         </configuration>
                     </execution>
