@@ -13,10 +13,7 @@ public class RealtimeEventConsumer {
 
     private final RealtimeService realtimeService;
 
-    @KafkaListener(
-            topics = "#{@kafkaProvider.getTopics()}",
-            groupId = "#{@kafkaProvider.getGroupId()}"
-    )
+    @KafkaListener(topics = "#{@kafkaProvider.getTopics()}", groupId = "#{@kafkaProvider.getGroupId()}")
     public void consume(final RealtimeEvent realtimeEvent, final Acknowledgment acknowledgment) {
         log.debug("Received Kafka event: eventId={}", realtimeEvent.eventId());
 

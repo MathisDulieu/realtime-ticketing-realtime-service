@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class RealtimeService {
 
-    public void doSomething(RealtimeEvent realtimeEvent) {
+    public void doSomething(final RealtimeEvent realtimeEvent) {
         log.info("I did something with eventId: {} ", realtimeEvent.eventId());
     }
 
